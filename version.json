@@ -1,0 +1,8 @@
+{
+ "v": "0.1.1",
+ "code": 2,
+ "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.1.1.apk",
+ "notes": "Otomatik güncelleme eklendi: yeni sürümler kendiliğinden iner ve kurulum ekranı açılır.",
+ "sha256": "342a91ee4eafb6eeb04b067f15a8d95443dcecf981cf661a1e6fe7e87a34bcfe",
+ "size": 458889
+}
