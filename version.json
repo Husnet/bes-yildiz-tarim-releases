@@ -1,8 +1,8 @@
 {
- "v": "0.2.0",
- "code": 3,
- "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.2.0.apk",
- "notes": "Bulut: veriler Firebase'de; telefon ve bilgisayar (bes-yildiz-tarim.web.app) aynı verileri görür. Ayarlar › Bulut ile bağlanın. Çalışanlara e-posta ile giriş.",
- "sha256": "e93dca5e93d59aaba5cd505ca289e171f09c46cb7cd7a0584841004980c0eb3e",
- "size": 471509
+ "v": "0.2.1",
+ "code": 4,
+ "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.2.1.apk",
+ "notes": "Hava durumunda Ay sekmesi: ay evreleri, ayın yenisi / eskisi, 30 günlük ay takvimi. Yönetici ve çalışanlar için yapay zeka asistanı (kayıtlar hakkında soru-cevap; Anthropic API anahtarı gerekir).",
+ "sha256": "67df6856677feebac0fcf8538963b1d29ba4a99265303f48129d183c7dc2953d",
+ "size": 481017
 }
