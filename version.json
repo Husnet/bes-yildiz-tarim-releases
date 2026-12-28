@@ -1,8 +1,8 @@
 {
- "v": "0.2.1",
- "code": 4,
- "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.2.1.apk",
- "notes": "Hava durumunda Ay sekmesi: ay evreleri, ayın yenisi / eskisi, 30 günlük ay takvimi. Yönetici ve çalışanlar için yapay zeka asistanı (kayıtlar hakkında soru-cevap; Anthropic API anahtarı gerekir).",
- "sha256": "67df6856677feebac0fcf8538963b1d29ba4a99265303f48129d183c7dc2953d",
- "size": 481017
+ "v": "0.2.2",
+ "code": 5,
+ "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.2.2.apk",
+ "notes": "Müşteriye özel iskonto ve kredi limiti (satışta uyarı), vade farkı hesabı, Tahsilat › Ajanda (senet, açık hesap ve tedarikçi vadeleri), Stok › Tanım'da yazdırılabilir fiyat listesi.",
+ "sha256": "4c68464909e1e3be66e4b2c6021970acbfa4546096c21635ed84f0931ccac764",
+ "size": 486950
 }
