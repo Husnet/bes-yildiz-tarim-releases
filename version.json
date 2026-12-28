@@ -1,8 +1,8 @@
 {
- "v": "0.2.3",
- "code": 6,
- "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.2.3.apk",
- "notes": "Müşteri ve tedarikçi kendi telefonundan girer: yönetici Hesaplar'da ya da müşteri kartında e-posta ve şifreyle giriş açar, giriş bilgilerini WhatsApp ile gönderir. Müşteri yalnız kendi hesabını görür: bakiye, aldıkları, ödemeleri, senetleri, reçeteleri.",
- "sha256": "99c2d65c28c037eebb449d0118f6e78b2ba5fc7ab316e5cf433eba442cb37080",
- "size": 491100
+ "v": "0.2.4",
+ "code": 7,
+ "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.2.4.apk",
+ "notes": "Müşteri kartında Satışı sil düğmesi (yönetici). Asistana fotoğraf ve ek: kamerayla fotoğraf çekme, galeriden fotoğraf ya da PDF gönderme (fatura, etiket, yaprak…). Bulut girişinde PIN ile bulut şifresi ayrımı daha açık.",
+ "sha256": "77d431c8d115dae608e14e2fe2d1c4e560507ad3d63468b10030f663b54cc0bc",
+ "size": 495489
 }
