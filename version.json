@@ -1,8 +1,8 @@
 {
- "v": "0.2.2",
- "code": 5,
- "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.2.2.apk",
- "notes": "Müşteriye özel iskonto ve kredi limiti (satışta uyarı), vade farkı hesabı, Tahsilat › Ajanda (senet, açık hesap ve tedarikçi vadeleri), Stok › Tanım'da yazdırılabilir fiyat listesi.",
- "sha256": "4c68464909e1e3be66e4b2c6021970acbfa4546096c21635ed84f0931ccac764",
- "size": 486950
+ "v": "0.2.3",
+ "code": 6,
+ "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.2.3.apk",
+ "notes": "Müşteri ve tedarikçi kendi telefonundan girer: yönetici Hesaplar'da ya da müşteri kartında e-posta ve şifreyle giriş açar, giriş bilgilerini WhatsApp ile gönderir. Müşteri yalnız kendi hesabını görür: bakiye, aldıkları, ödemeleri, senetleri, reçeteleri.",
+ "sha256": "99c2d65c28c037eebb449d0118f6e78b2ba5fc7ab316e5cf433eba442cb37080",
+ "size": 491100
 }
