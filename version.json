@@ -1,8 +1,8 @@
 {
- "v": "0.2.4",
- "code": 7,
- "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.2.4.apk",
- "notes": "Müşteri kartında Satışı sil düğmesi (yönetici). Asistana fotoğraf ve ek: kamerayla fotoğraf çekme, galeriden fotoğraf ya da PDF gönderme (fatura, etiket, yaprak…). Bulut girişinde PIN ile bulut şifresi ayrımı daha açık.",
- "sha256": "77d431c8d115dae608e14e2fe2d1c4e560507ad3d63468b10030f663b54cc0bc",
- "size": 495489
+ "v": "0.2.5",
+ "code": 8,
+ "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.2.5.apk",
+ "notes": "Kırmızı silme düğmeleri (yönetici): firma kartında Alışı sil, firma ve müşteri ödemelerinde Ödeme sil, makbuzdan silme. Alıştan yanlış yazılan tek ürünü çıkarma. Listelerde Hepsini sil.",
+ "sha256": "4358c2dc6123706938cd7952cc70d9717dfc0a1b6ac3f0aef344a99e55bc8361",
+ "size": 498341
 }
