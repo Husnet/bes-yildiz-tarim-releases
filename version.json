@@ -1,8 +1,8 @@
 {
- "v": "0.2.6",
- "code": 9,
- "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.2.6.apk",
- "notes": "Tedarikçi hesabı gelir-giderden ayrı: ana sayfada kalan borç, alınan ve ödenen; dokununca firma firma hesap. Gider sayfasında yalnız işletme giderleri.",
- "sha256": "621780dcd4f425e6615f304ed9d04d27ad9b28a63e9327a996bcda70e6c3aced",
- "size": 499299
+ "v": "0.2.7",
+ "code": 10,
+ "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.2.7.apk",
+ "notes": "Sera ziyaretleri: gittiğiniz seraları konumuyla ekleyin, haritada görün, ziyaretleri ve sıradaki günü yazın. Gider kalemleri: kişi, araç ya da masraf adlarını kendiniz ekleyin; Hamal, Yemek ve Dükkan masrafı hazır.",
+ "sha256": "4ff1a0d59776f224f76e89029dfb33323e86e579415fd3f18e232cba10b39379",
+ "size": 662638
 }
