@@ -1,8 +1,8 @@
 {
- "v": "0.2.8",
- "code": 11,
- "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.2.8.apk",
- "notes": "Gübre hesabı ve dükkan hesabı ayrıldı: gübre satışı, tahsilat ve alış bir yerde; kira, personel gibi dükkan giderleri ayrı yerde görünür. Gelir ve gider girerken hangi hesaba yazılacağını seçebilirsiniz.",
- "sha256": "cfd75fda10ae6e7fcc5e546375636ca17e3f6a684e488078abcb600eb4b70dd2",
- "size": 665829
+ "v": "0.2.9",
+ "code": 12,
+ "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.2.9.apk",
+ "notes": "Satış düzeltme: satış ayrıntısında “Satışı düzelt” (masaüstünde “Düzelt”). Satış aynı numarayla açılır; kaydedince stok, müşteri hesabı, tahsilat ve senet yeni hâline göre düzelir.",
+ "sha256": "2e498f8f6f773c32764b21c78c13d36002a8577c69eaa1ef774d39a56e261587",
+ "size": 668678
 }
