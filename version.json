@@ -1,8 +1,8 @@
 {
- "v": "0.3.2",
- "code": 14,
- "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.3.2.apk",
- "notes": "Fiyatsız teslim irsaliyesi: satış ayrıntısında “İrsaliye (fiyatsız)” düğmesi. Yalnız ürün adı ve miktar yazar; yazdırılır, PDF olarak kaydedilir ya da WhatsApp ile gönderilir.",
- "sha256": "b18422833b0bb9c2685b00fcca72b4ea4dc9dff50adf6caf125b8ac4da79508e",
- "size": 669424
+ "v": "0.3.3",
+ "code": 15,
+ "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.3.3.apk",
+ "notes": "Alış ve firma ödemesi düzeltme: firma carisinde alışa ya da ödemeye dokunun, Düzelt ya da Sil. Alışta ürün, miktar ve fiyat değiştirilebilir; stok ve firma borcu kendiliğinden düzelir. Masaüstünde de Düzelt düğmesi.",
+ "sha256": "0b312fe68afd89c50ba6b0a68cb4507854d8f0fd207d71d5ed05084d62c77d04",
+ "size": 673756
 }
