@@ -1,8 +1,8 @@
 {
- "v": "0.2.9",
- "code": 12,
- "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.2.9.apk",
- "notes": "Satış düzeltme: satış ayrıntısında “Satışı düzelt” (masaüstünde “Düzelt”). Satış aynı numarayla açılır; kaydedince stok, müşteri hesabı, tahsilat ve senet yeni hâline göre düzelir.",
- "sha256": "2e498f8f6f773c32764b21c78c13d36002a8577c69eaa1ef774d39a56e261587",
- "size": 668678
+ "v": "0.3.0",
+ "code": 13,
+ "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.3.0.apk",
+ "notes": "Müşteri hesabında her satış ve tahsilat kendi tarihinde ayrı görünür; dokununca ayrıntısı açılır. Satış ve tahsilat oradan düzeltilir ya da silinir (yönetici).",
+ "sha256": "7a64797f684ba55b84a964cae4eb3da86937a441dd0fd014b0ecfbf5369907d9",
+ "size": 669031
 }
