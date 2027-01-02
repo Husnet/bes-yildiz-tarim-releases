@@ -1,8 +1,8 @@
 {
- "v": "0.3.0",
- "code": 13,
- "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.3.0.apk",
- "notes": "Müşteri hesabında her satış ve tahsilat kendi tarihinde ayrı görünür; dokununca ayrıntısı açılır. Satış ve tahsilat oradan düzeltilir ya da silinir (yönetici).",
- "sha256": "7a64797f684ba55b84a964cae4eb3da86937a441dd0fd014b0ecfbf5369907d9",
- "size": 669031
+ "v": "0.3.2",
+ "code": 14,
+ "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.3.2.apk",
+ "notes": "Fiyatsız teslim irsaliyesi: satış ayrıntısında “İrsaliye (fiyatsız)” düğmesi. Yalnız ürün adı ve miktar yazar; yazdırılır, PDF olarak kaydedilir ya da WhatsApp ile gönderilir.",
+ "sha256": "b18422833b0bb9c2685b00fcca72b4ea4dc9dff50adf6caf125b8ac4da79508e",
+ "size": 669424
 }
