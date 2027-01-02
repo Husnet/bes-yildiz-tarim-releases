@@ -1,8 +1,8 @@
 {
- "v": "0.3.3",
- "code": 15,
- "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.3.3.apk",
- "notes": "Alış ve firma ödemesi düzeltme: firma carisinde alışa ya da ödemeye dokunun, Düzelt ya da Sil. Alışta ürün, miktar ve fiyat değiştirilebilir; stok ve firma borcu kendiliğinden düzelir. Masaüstünde de Düzelt düğmesi.",
- "sha256": "0b312fe68afd89c50ba6b0a68cb4507854d8f0fd207d71d5ed05084d62c77d04",
- "size": 673756
+ "v": "0.3.4",
+ "code": 16,
+ "apk": "https://raw.githubusercontent.com/Husnet/bes-yildiz-tarim-releases/main/5YildizTarim-0.3.4.apk",
+ "notes": "Hazır senet: müşteri carisinde ve satış ayrıntısında irsaliyenin yanında. Satış belgesi ve bono müşterinin bilgileriyle hazırlanır; vade, tutar ve kefil değiştirilebilir. Gider türlerine Banka faizi eklendi.",
+ "sha256": "d1b5288ce9822d25fece5a23adca7d1efd501f277205dee87caf0bad91e37431",
+ "size": 675951
 }
